@@ -1,9 +1,6 @@
+<h1 align="center">✈️2026 机场排名（精选机场推荐）</h1>
 <table width="100%" align="center" cellpadding="10" cellspacing="0">
   <tbody>
-    <tr>
-      <td colspan="4" align="center"><div dir="auto">
-       <h1>2026机场排名推荐，机场对比测评，机场导航大全</h1></td>
-    </tr>
     <tr>
       <td width="215"><strong>机场名称</strong></td>
       <td width="424"><strong>机场特点</strong></td>
